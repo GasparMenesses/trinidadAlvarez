@@ -13,7 +13,6 @@ const AREA_OPTIONS = [
 const PREFERENCES = [
   { id: 'email', label: 'Email' },
   { id: 'whatsapp', label: 'WhatsApp' },
-  { id: 'llamada', label: 'Llamada' },
 ]
 
 const EMPTY = { nombre: '', email: '', telefono: '', mensaje: '', preferencia: 'email' }

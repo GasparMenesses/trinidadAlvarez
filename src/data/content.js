@@ -111,7 +111,7 @@ export const VALUES = [
 export const STEPS = [
   {
     title: 'Me contás tu caso',
-    text: 'Escribime desde el formulario, por WhatsApp o por teléfono. Con un breve resumen de tu situación alcanza para empezar.',
+    text: 'Escribime desde el formulario o por WhatsApp. Con un breve resumen de tu situación alcanza para empezar.',
   },
   {
     title: 'Analizamos tu situación',
@@ -130,7 +130,7 @@ export const STEPS = [
 export const FAQS = [
   {
     q: '¿Cómo es la primera consulta?',
-    a: 'Podés escribirme desde el formulario de esta web, por WhatsApp o por teléfono, contándome brevemente tu situación. Con esa información coordinamos una reunión para analizar tu caso en profundidad y ver cuáles son los pasos a seguir.',
+    a: 'Podés escribirme desde el formulario de esta web o por WhatsApp, contándome brevemente tu situación. Con esa información coordinamos una reunión para analizar tu caso en profundidad y ver cuáles son los pasos a seguir.',
   },
   {
     q: '¿Qué documentación tengo que llevar?',

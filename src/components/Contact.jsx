@@ -6,7 +6,6 @@ import './Contact.css'
 const CHANNELS = [
   { icon: 'mail', label: 'Email', value: CONTACT.email, href: `mailto:${CONTACT.email}` },
   { icon: 'whatsapp', label: 'WhatsApp', value: CONTACT.phoneDisplay, href: whatsappLink(), external: true },
-  { icon: 'phone', label: 'Teléfono', value: CONTACT.phoneDisplay, href: CONTACT.phoneHref },
   { icon: 'instagram', label: 'Instagram', value: CONTACT.instagramHandle, href: CONTACT.instagram, external: true },
   { icon: 'linkedin', label: 'LinkedIn', value: 'Trinidad Alvarez Avondet', href: CONTACT.linkedin, external: true },
 ]
@@ -24,7 +23,7 @@ export default function Contact({ area, onAreaChange }) {
           </h2>
           <p className="section-lead" data-reveal>
             Completá el formulario y tu consulta me llega directamente al correo. Si preferís, también podés
-            escribirme o llamarme.
+            escribirme por email o WhatsApp.
           </p>
 
           <ul className="channels" data-reveal>
