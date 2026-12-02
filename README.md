@@ -64,7 +64,7 @@ Netlify, Vercel, Cloudflare Pages, GitHub Pages o el hosting de un dominio propi
 
 ```
 src/
-  components/   Nav, Hero, Marquee, Areas, About, Formacion, Process, Faq, Contact, ContactForm, Footer…
+  components/   Nav, Hero, Areas, About, Formacion, Process, Faq, Contact, ContactForm, Footer…
   data/         textos del sitio
   hooks/        animación de aparición al hacer scroll
   lib/          envío del formulario (FormSubmit)

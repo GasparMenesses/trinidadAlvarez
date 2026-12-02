@@ -324,9 +324,9 @@
 
 /* Franja inferior */
 .hero__meta {
-  display: flex;
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
   align-items: center;
-  justify-content: space-between;
   gap: 1rem;
   padding-block: 1.4rem 1.9rem;
   border-top: 1px solid var(--line);
@@ -335,6 +335,10 @@
   letter-spacing: 0.22em;
   text-transform: uppercase;
   color: var(--muted);
+}
+
+.hero__meta > span:last-child {
+  text-align: right;
 }
 
 .hero__scroll {
@@ -406,7 +410,8 @@
   }
 
   .hero__meta {
-    justify-content: center;
+    grid-template-columns: 1fr;
+    justify-items: center;
   }
 }
 

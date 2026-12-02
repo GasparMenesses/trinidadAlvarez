@@ -109,7 +109,7 @@ export default function Hero() {
       </div>
 
       <div className="container hero__meta hero-in" style={{ '--d': 900 }}>
-        <span>Colonia del Sacramento — Uruguay</span>
+        <span>Colonia</span>
         <a href="#areas" className="hero__scroll">
           Deslizá <span aria-hidden="true" />
         </a>

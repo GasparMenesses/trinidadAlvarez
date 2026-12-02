@@ -6,7 +6,6 @@ import Faq from './components/Faq.jsx'
 import Footer from './components/Footer.jsx'
 import Formacion from './components/Formacion.jsx'
 import Hero from './components/Hero.jsx'
-import Marquee from './components/Marquee.jsx'
 import Nav from './components/Nav.jsx'
 import Process from './components/Process.jsx'
 import WhatsAppFab from './components/WhatsAppFab.jsx'
@@ -30,7 +29,6 @@ export default function App() {
       <Nav />
       <main id="contenido">
         <Hero />
-        <Marquee />
         <Areas onConsult={consultAbout} />
         <About />
         <Formacion />

@@ -50,7 +50,7 @@ export default function About() {
           <div className="about__text" data-reveal>
             <p className="about__intro">
               Soy Trinidad Alvarez Avondet, abogada y procuradora egresada de la Universidad de la República. Ejerzo en
-              Colonia del Sacramento y brindo asesoramiento y servicios jurídicos en derecho civil, laboral, de familia
+              Colonia y brindo asesoramiento y servicios jurídicos en derecho civil, laboral, de familia
               y administrativo.
             </p>
             <p>

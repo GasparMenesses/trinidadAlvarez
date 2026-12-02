@@ -6,7 +6,7 @@ export const CONTACT = {
   phoneDisplay: '099 44 93 01',
   phoneHref: 'tel:+59899449301',
   whatsapp: '59899449301',
-  city: 'Colonia del Sacramento',
+  city: 'Colonia',
   country: 'Uruguay',
   instagram: 'https://www.instagram.com/talvarez.abogada/',
   instagramHandle: '@talvarez.abogada',

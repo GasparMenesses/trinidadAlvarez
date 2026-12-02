@@ -56,28 +56,10 @@ export const AREAS = [
   },
 ]
 
-export const MARQUEE = [
-  'Contratos',
-  'Desalojos',
-  'Daños y perjuicios',
-  'Accidentes de tránsito',
-  'Procesos laborales',
-  'Audiencias en el Ministerio',
-  'Liquidaciones laborales',
-  'Divorcios',
-  'Pensión alimenticia',
-  'Régimen de visitas',
-  'Sucesiones',
-  'Trámites ante BPS',
-  'Recursos administrativos',
-  'Prescripción de deudas',
-  'Juicios contra el Estado',
-]
-
 export const DEGREES = [
   { year: '2021', title: 'Procuradora', place: 'Universidad de la República' },
   { year: '2024', title: 'Abogada', place: 'Universidad de la República' },
-  { year: 'Hoy', title: 'Ejercicio profesional', place: 'Colonia del Sacramento' },
+  { year: 'Hoy', title: 'Ejercicio profesional', place: 'Colonia' },
 ]
 
 // Formación complementaria (publicación "Formación" de su Instagram).
