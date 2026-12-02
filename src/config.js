@@ -2,7 +2,7 @@
 // Si cambia el teléfono, el email o las redes, alcanza con editar este archivo.
 
 export const CONTACT = {
-  email: 'alvareztrinidad98@outlook.com',
+  email: 'dra.trinidadalvarez@gmail.com',
   phoneDisplay: '099 44 93 01',
   phoneHref: 'tel:+59899449301',
   whatsapp: '59899449301',
